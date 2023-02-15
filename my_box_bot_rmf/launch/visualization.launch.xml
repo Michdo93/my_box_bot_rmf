@@ -35,6 +35,7 @@
       <param name="fleet_state_nose_scale" value="$(var fleet_state_nose_scale)"/>
       <!-- Radius parameters for fleets available in rmf_demos -->
       <param name="box_bot_radius" value="0.1"/>
+      <param name="barista_radius" value="0.17"/>
       <param name="initial_map_name" value="$(var map_name)"/>
     </node>
 
