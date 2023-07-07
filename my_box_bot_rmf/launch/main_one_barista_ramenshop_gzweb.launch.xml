@@ -11,7 +11,8 @@
         <arg name="barista_name" value="barista_1"/>
         <arg name="fleet_name" value="barista"/>
     </include>
-    <include file="$(find-pkg-share my_box_bot_rmf)/launch/rmf_only_common.launch.xml"/>
+
+	<!--<include file="$(find-pkg-share my_box_bot_rmf)/launch/rmf_only_common.launch.xml"/>-->
 
 
 
