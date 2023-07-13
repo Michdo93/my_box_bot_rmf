@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<launch>
+
+    <include file="$(find-pkg-share barista_gazebo)/launch/start_pantry_hri_world_gzweb.launch.py"/>
+
+    <include file="$(find-pkg-share barista_gazebo)/launch/barista_1_ramenshop.launch.py"/>
+    <include file="$(find-pkg-share main_navigation)/launch/start_nav_barista_1_ramenshop_pantry.launch.xml"/>
+    <include file="$(find-pkg-share barista_gazebo)/launch/one_barista_bat_system.launch.xml"/>
+    <include file="$(find-pkg-share rmf_to_nav)/launch/start_rmf_to_nav_v2.launch.xml">
+        <arg name="barista_name" value="barista_1"/>
+        <arg name="fleet_name" value="barista"/>
+    </include>
+
+
+
+</launch>
