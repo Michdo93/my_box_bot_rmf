@@ -11,6 +11,6 @@
         <arg name="fleet_name" value="barista"/>
     </include>
 
-
+    <include file="$(find-pkg-share object_teleporter_pkg)/launch/start_manual_teleport.launch.xml"/>
 
 </launch>
